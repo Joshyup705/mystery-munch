@@ -1,0 +1,17 @@
+# Cache & file kompilasi Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment (jika suatu saat dipakai)
+venv/
+.venv/
+env/
+
+# Progres & data testing lokal (agar tidak menimpa data tim)
+progress.json
+
+# File sistem / editor
+.DS_Store
+Thumbs.db
+.vscode/
